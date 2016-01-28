@@ -2,6 +2,8 @@ Welcome to the code-life wiki!
 
 ## 收藏
 ### blog
+<a href="http://www.ruanyifeng.com/blog">阮一峰</a>
+
 <a href="https://github.com/fouber/blog">fouber前端文章</a>
 
 ### javaScript
