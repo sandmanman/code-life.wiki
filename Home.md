@@ -1,1 +1,26 @@
 Welcome to the code-life wiki!
+
+## 收藏
+### blog
+<a href="https://github.com/fouber/blog">fouber前端文章</a>
+
+### javaScript
+<a href="http://island205.github.io/HelloSea.js/index.html">Sea.js</a>
+
+### 牛逼的库
+
+<a href="https://github.com/aralejs/aralejs.org/">aralejs</a>
+
+### CSS在线工具
+<a href="http://linxz.github.io/tianyizone/">CSS小工具集合</a>
+<a href="http://www.cnblogs.com/lhb25/archive/2012/09/27/10-css3-online-generator-tools.html">CSS3 Maker</a>
+<a href="http://border-radius.com/">Border Radius</a>
+<a href="http://css3generator.com/">CSS3 Generator</a>
+<a href="http://westciv.com/tools/gradients/">CSS3 Tool</a>
+<a href="http://cssanimate.com/">CSS3 Keyframes Animation Generator</a>
+<a href="http://matthewlein.com/ceaser/">Ceaser - CSS Easing Animation Tool - Matthew Lein</a>
+<a href="https://jeremyckahn.github.io/stylie/">Stylie</a>
+<a href="http://labs.pufen.net/my_collection/hex_change.html">CSS背景颜色属性值转换 v3</a>
+
+### 有用的集合
+<a href="http://f2er.club/">醉牛前端</a>
