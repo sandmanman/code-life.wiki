@@ -36,3 +36,6 @@ Welcome to the code-life wiki!
 <a href="http://f2er.club/">醉牛前端</a>
 
 <a href="http://fredsarmento.me/frontend-tools/">frontend-tools</a>
+
+### 规范
+<a href="http://alloyteam.github.io/CodeGuide/">CodeGuide</a>
