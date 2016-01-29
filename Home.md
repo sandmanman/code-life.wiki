@@ -32,10 +32,11 @@ Welcome to the code-life wiki!
 
 <a href="http://labs.pufen.net/my_collection/hex_change.html">CSS背景颜色属性值转换 v3</a>
 
-### 有用的集合
+### 有用的
 <a href="http://f2er.club/">醉牛前端</a>
 
 <a href="http://fredsarmento.me/frontend-tools/">frontend-tools</a>
+<a href="http://alloyteam.github.io/AlloyDesigner/">AlloyDesigner</a>对比设计图
 
 ### 规范
 <a href="http://alloyteam.github.io/CodeGuide/">CodeGuide</a>
