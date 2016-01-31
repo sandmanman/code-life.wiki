@@ -33,6 +33,8 @@ Welcome to the code-life wiki!
 <a href="http://labs.pufen.net/my_collection/hex_change.html">CSS背景颜色属性值转换 v3</a>
 
 ### 有用的
+<a href="https://github.com/leeethe/fex-edu">FEX学院</a>
+
 <a href="http://f2er.club/">醉牛前端</a>
 
 <a href="http://fredsarmento.me/frontend-tools/">frontend-tools</a>
