@@ -9,7 +9,8 @@ Welcome to the code-life wiki!
 ### javaScript
 <a href="http://island205.github.io/HelloSea.js/index.html">Sea.js</a>
 
-#### 牛逼的库
+#### 牛逼的框架
+<a href="http://www.foundcss.com/">Foundation</a>
 
 <a href="https://github.com/aralejs/aralejs.org/">aralejs</a>
 
