@@ -9,6 +9,8 @@ Welcome to the code-life wiki!
 ### javaScript
 <a href="http://island205.github.io/HelloSea.js/index.html">Sea.js</a>
 
+<a href="http://cn.vuejs.org/">VUE.JS</a>
+
 #### 牛逼的框架
 <a href="http://www.foundcss.com/">Foundation</a>
 
@@ -40,6 +42,8 @@ Welcome to the code-life wiki!
 
 #### 有用的
 <a href="https://github.com/leeethe/fex-edu">FEX学院</a>
+
+<a href="https://github.com/ele828/react-native-guide">React-Native学习指南</a>
 
 <a href="http://f2er.club/">醉牛前端</a>
 
