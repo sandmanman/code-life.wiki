@@ -16,6 +16,8 @@ Welcome to the code-life wiki!
 
 <a href="https://github.com/aralejs/aralejs.org/">aralejs</a>
 
+<a href="https://github.com/h5bp/html5-boilerplate">html5-boilerplate</a>HTML5模版
+
 #### 移动框架
 <a href="http://frozenui.github.io/">Frozen UI</a>
 
