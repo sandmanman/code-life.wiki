@@ -6,6 +6,10 @@ Welcome to the code-life wiki!
 
 <a href="https://github.com/fouber/blog">fouber前端文章</a>
 
+###教程
+<a href="http://www.runoob.com/">菜鸟教程</a>
+<a href="https://laravist.com/series/vue-js-1-0-in-action-series">Vue.js1.0</a>
+
 ### javaScript
 <a href="http://island205.github.io/HelloSea.js/index.html">Sea.js</a>
 
