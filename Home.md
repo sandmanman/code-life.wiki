@@ -1,6 +1,5 @@
 Welcome to the code-life wiki!
 
-### 收藏
 #### blog
 <a href="http://www.ruanyifeng.com/blog">阮一峰</a>
 
