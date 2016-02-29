@@ -58,3 +58,13 @@ Welcome to the code-life wiki!
 
 #### 规范
 <a href="http://alloyteam.github.io/CodeGuide/">CodeGuide</a>
+
+###Sublime Text3
+<a href="https://github.com/spadgos/sublime-jsdocs">sublime-jsdocs</a>注释插件
+
+<a href="https://github.com/kemayo/sublime-text-git">sublime-text-git</a>Git
+
+*主题
+<a href="https://github.com/allanhortle/Centurion">Centurion</a>
+
+<a href="https://github.com/kkga/spacegray">spacegray</a>
