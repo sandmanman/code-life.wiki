@@ -64,8 +64,6 @@ Welcome to the code-life wiki!
 
 <a href="https://github.com/kemayo/sublime-text-git">sublime-text-git</a>Git
 
-**主题
+<a href="https://github.com/allanhortle/Centurion">Centurion</a>主题
 
-<a href="https://github.com/allanhortle/Centurion">Centurion</a>
-
-<a href="https://github.com/kkga/spacegray">spacegray</a>
+<a href="https://github.com/kkga/spacegray">spacegray</a>主题
